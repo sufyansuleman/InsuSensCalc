@@ -56,11 +56,22 @@ test_that("Avignon_Sim is the data-driven weighted mean of Si0 and Si120 (Sulema
                tolerance = 1e-9)
 })
 
+test_that("Quicki uses base-10 logarithms (Katz 2000)", {
+  r <- example_data[1, ]
+  expected <- 1 / (log10(r$G0 * 18) + log10(r$I0 / 6))
+  expect_equal(res$Quicki[1], expected, tolerance = 1e-9)
+  expect_equal(res$Quicki[1], 0.494758, tolerance = 1e-5)
+  expect_equal(
+    res$Quicki,
+    1 / (log10(example_data$G0 * 18) + log10(example_data$I0 / 6)),
+    tolerance = 1e-9
+  )
+})
+
 test_that("a spread of unchanged indices remain stable (row 1)", {
   expect_equal(res$Fasting_inv[1],  -1.166667,  tolerance = 1e-5)
   expect_equal(res$Raynaud[1],       34.285714, tolerance = 1e-5)
   expect_equal(res$Homa_IR_inv[1],  -0.259259,  tolerance = 1e-5)
-  expect_equal(res$Quicki[1],        0.214871,  tolerance = 1e-5)
   expect_equal(res$Isi_120[1],       8.547009,  tolerance = 1e-5)
   expect_equal(res$LIRI_inv[1],     -0.822550,  tolerance = 1e-5)
   expect_equal(res$Lipo_inv[1],     -0.583333,  tolerance = 1e-5)
