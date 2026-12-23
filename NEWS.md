@@ -70,6 +70,11 @@ the conversion formulas below.
 - Pinned the corrected `Quicki` and `Firi` values, added formula-identity tests for
   both, and added a guard that fails if `Quicki` regresses to the natural logarithm.
 
+## Acknowledgements
+
+- Thanks to @JMLuther for reporting the QUICKI log base (#2) and to @M-Colley for
+  independently confirming it and proposing a fix (#3).
+
 # InsuSensCalc 0.1.0 (2026-06-09)
 
 ## Formula corrections (change computed values)
