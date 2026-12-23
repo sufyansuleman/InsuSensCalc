@@ -90,7 +90,7 @@ head(res)
 
 ## About this package
 
-This package was developed as part of the study available at https://pubmed.ncbi.nlm.nih.gov/38635292/. The package was used to support the analyses reported in that work, and it is intended for researchers who need a consistent, easy-to-use calculator for insulin sensitivity indices.
+This package was developed as part of the study available at https://doi.org/10.1210/clinem/dgae275. The package was used to support the analyses reported in that work, and it is intended for researchers who need a consistent, easy-to-use calculator for insulin sensitivity indices.
 
 ## Key features
 
@@ -374,7 +374,7 @@ Or in BibTeX:
 
 This package was developed from and used in the published study:
 
-- PubMed: <https://pubmed.ncbi.nlm.nih.gov/38635292/>
+- Suleman et al. 2024, *J Clin Endocrinol Metab* 109(11):2754-2763: <https://doi.org/10.1210/clinem/dgae275>
 
 > Suleman S, et al. InsuSensCalc package for insulin sensitivity index calculation. Study available at PubMed PMID 38635292. Please cite the package and the underlying study when using it in your research.
 
