@@ -31,7 +31,10 @@ expected on CRAN's check systems.
 ## Test environments
 
 * Local: Windows 11, R 4.4.0
-* win-builder (R-devel and R-release): pending
+* win-builder: R-devel (2026-12-21 r91136 ucrt)
+
+win-builder gave one NOTE, asking for a DOI in place of a PubMed URL in
+README.md. The URL has been replaced with the DOI.
 
 ## Reverse dependencies
 
