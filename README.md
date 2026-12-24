@@ -355,15 +355,15 @@ If you use `InsuSensCalc` in your research, please cite both the package and the
 
 ### Citing the package
 
-Suleman, S. (2025). InsuSensCalc: An R package for computing insulin sensitivity indices. Zenodo. <https://doi.org/10.5281/zenodo.20647742>
+Suleman, S. (2026). InsuSensCalc: An R package for computing insulin sensitivity indices. Zenodo. <https://doi.org/10.5281/zenodo.20647742>
 
 Or in BibTeX:
 
 ```bibtex
-@software{suleman_insusensecalc_2025,
+@software{suleman_insusensecalc_2026,
   author    = {Suleman, Sufyan},
   title     = {InsuSensCalc: An R package for computing insulin sensitivity indices},
-  year      = {2025},
+  year      = {2026},
   publisher = {Zenodo},
   doi       = {10.5281/zenodo.20647742},
   url       = {https://doi.org/10.5281/zenodo.20647742}
